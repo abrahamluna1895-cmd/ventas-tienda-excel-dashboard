@@ -1,0 +1,501 @@
+﻿id,nombre,ciudad,segmento,fecha_alta
+1,María Medina Romero,Ciudad de México,Frecuente,2025-06-22
+2,Camila Sánchez Pérez,Tijuana,Nuevo,2026-08-07
+3,Valeria Jiménez Jiménez,Mérida,Frecuente,2024-12-16
+4,Jorge Ramos Morales,Ciudad de México,Nuevo,2026-06-29
+5,Iván Hernández Pérez,Puebla,Frecuente,2026-01-17
+6,Ricardo García Morales,Guadalajara,Nuevo,2023-07-26
+7,Miguel Medina Álvarez,Puebla,Frecuente,2026-02-28
+8,Renata Reyes Cruz,Ciudad de México,Nuevo,2024-10-28
+9,Valeria Ortiz Castillo,Ciudad de México,Nuevo,2024-11-17
+10,Renata Díaz Aguilar,Tijuana,Nuevo,2026-09-01
+11,Sergio Jiménez González,Monterrey,Frecuente,2025-11-10
+12,Jorge Cruz Rodríguez,Mérida,VIP,2023-03-31
+13,Luis Gutiérrez Castillo,Ciudad de México,Nuevo,2026-06-16
+14,Mariana Hernández Castillo,Ciudad de México,Frecuente,2025-10-01
+15,Fernando Hernández Hernández,Ciudad de México,Nuevo,2024-10-01
+16,Diego Jiménez Torres,León,Nuevo,2026-09-20
+17,Lucía Ramos Torres,Querétaro,VIP,2023-11-20
+18,Laura Hernández Torres,Ciudad de México,Frecuente,2025-02-13
+19,María Ramos Pérez,Guadalajara,Nuevo,2024-02-21
+20,María Ruiz López,Guadalajara,Nuevo,2025-08-04
+21,Karla Ramos Sánchez,Ciudad de México,Nuevo,2025-12-13
+22,Ricardo Martínez Herrera,Monterrey,Frecuente,2025-08-22
+23,Diego Sánchez Gutiérrez,Ciudad de México,Frecuente,2025-06-26
+24,Fernanda Hernández Ruiz,Puebla,Nuevo,2026-10-18
+25,María Vázquez Aguilar,Guadalajara,Nuevo,2026-01-27
+26,Diego Gutiérrez Torres,Puebla,VIP,2023-10-17
+27,Fernando Medina Ramírez,Ciudad de México,Frecuente,2024-01-25
+28,Jorge Aguilar Ortiz,Guadalajara,Nuevo,2024-04-21
+29,Fernando Sánchez Ramírez,Guadalajara,Nuevo,2026-06-17
+30,Ricardo González Aguilar,Guadalajara,Frecuente,2025-07-15
+31,Raúl Cruz Reyes,Guadalajara,Nuevo,2026-07-02
+32,Fernando Medina Romero,Guadalajara,Frecuente,2024-08-21
+33,Lucía López García,Ciudad de México,Nuevo,2024-03-22
+34,Andrés Ruiz Gutiérrez,Puebla,Nuevo,2025-05-03
+35,José López Díaz,Ciudad de México,Nuevo,2026-08-24
+36,Jorge Torres Ramírez,León,Nuevo,2025-03-04
+37,Carlos Medina Gómez,Querétaro,Nuevo,2025-02-20
+38,Iván López Herrera,Puebla,Frecuente,2025-08-07
+39,Sofía Gómez Cruz,Mérida,VIP,2026-01-22
+40,Laura Reyes Chávez,Puebla,VIP,2024-01-18
+41,Mariana Ortiz Cruz,Ciudad de México,Nuevo,2024-09-18
+42,Fernanda Álvarez Mendoza,León,Nuevo,2024-06-18
+43,Héctor García Aguilar,Ciudad de México,Nuevo,2026-01-19
+44,Pablo Díaz Cruz,Monterrey,Nuevo,2025-10-12
+45,Lucía Aguilar Martínez,Tijuana,VIP,2025-09-13
+46,Iván González Ramírez,Querétaro,Frecuente,2025-11-28
+47,José Herrera Martínez,Mérida,Frecuente,2024-11-16
+48,Alejandra Díaz González,Puebla,Nuevo,2023-09-11
+49,Miguel Cruz Ruiz,Puebla,Nuevo,2026-07-18
+50,Jorge Ortiz Flores,Querétaro,Nuevo,2026-08-15
+51,Jorge Aguilar Mendoza,Querétaro,Nuevo,2026-02-01
+52,Camila Ramírez Torres,Ciudad de México,Nuevo,2025-11-02
+53,Gabriela Ramírez Herrera,Ciudad de México,Nuevo,2026-03-13
+54,Lucía Ramos Hernández,Mérida,Frecuente,2024-11-27
+55,María Mendoza Vázquez,Monterrey,Nuevo,2025-05-30
+56,Pablo Ramírez Hernández,Puebla,Nuevo,2026-10-12
+57,Ana Flores Romero,León,Frecuente,2023-06-25
+58,Carlos Mendoza Ramírez,Guadalajara,Frecuente,2023-12-08
+59,Laura Castillo Reyes,Tijuana,VIP,2024-06-08
+60,Mariana Ortiz Vázquez,Ciudad de México,VIP,2024-12-25
+61,Mariana García Martínez,Querétaro,VIP,2023-03-10
+62,María Herrera Ortiz,Ciudad de México,Nuevo,2023-04-19
+63,Iván González Díaz,Querétaro,Nuevo,2024-06-01
+64,Luis Chávez Gómez,Mérida,Nuevo,2026-05-20
+65,Diego Díaz González,Tijuana,VIP,2025-02-22
+66,Valeria González Hernández,Querétaro,VIP,2025-05-13
+67,Daniela Gómez Herrera,Monterrey,Frecuente,2026-05-25
+68,Lucía Álvarez Ramos,Monterrey,Nuevo,2025-12-08
+69,Luis Herrera Gómez,Mérida,Nuevo,2026-10-04
+70,Jorge Aguilar Sánchez,Monterrey,Frecuente,2024-10-11
+71,Karla Martínez Gómez,Ciudad de México,Nuevo,2026-03-27
+72,Emilio Díaz Herrera,Puebla,Nuevo,2025-09-24
+73,Camila Vázquez Ruiz,Ciudad de México,Nuevo,2025-08-19
+74,Alejandra González Medina,Ciudad de México,Nuevo,2026-06-10
+75,Lucía Sánchez Ramos,Querétaro,Nuevo,2025-10-28
+76,Laura Álvarez Álvarez,Monterrey,Frecuente,2023-07-19
+77,Laura Herrera Vázquez,Ciudad de México,Frecuente,2026-02-07
+78,Ana Pérez Castillo,Ciudad de México,Nuevo,2026-09-05
+79,Lucía Flores Álvarez,Querétaro,Frecuente,2023-10-10
+80,Lucía Vázquez Álvarez,Ciudad de México,Frecuente,2024-05-24
+81,Karla Ramos Castillo,Puebla,VIP,2025-07-18
+82,Renata Sánchez Ramírez,Monterrey,VIP,2024-07-22
+83,Laura Álvarez Ortiz,Ciudad de México,Nuevo,2025-01-10
+84,José Morales Ramos,León,Frecuente,2025-04-10
+85,Luis Ramos Jiménez,Puebla,Frecuente,2025-01-14
+86,Sofía Rodríguez Chávez,Tijuana,Nuevo,2023-01-23
+87,Lucía Reyes Gómez,Tijuana,Nuevo,2025-12-31
+88,Daniela Chávez Álvarez,Guadalajara,VIP,2023-12-08
+89,Camila Sánchez Sánchez,Querétaro,Nuevo,2024-08-01
+90,Ana Aguilar Rodríguez,Ciudad de México,Frecuente,2025-04-20
+91,Ricardo Flores Ramírez,Guadalajara,VIP,2026-01-14
+92,Camila López Romero,León,VIP,2026-02-13
+93,Miguel Gómez Mendoza,Ciudad de México,Nuevo,2024-06-14
+94,Héctor Morales Aguilar,Mérida,VIP,2026-01-10
+95,Pablo Díaz Flores,Tijuana,Nuevo,2026-10-23
+96,Ana Martínez Herrera,León,Frecuente,2025-07-24
+97,Miguel Pérez Gutiérrez,Guadalajara,Nuevo,2025-07-16
+98,Miguel Hernández Martínez,Querétaro,Nuevo,2025-05-14
+99,Fernanda Vázquez Gómez,Ciudad de México,Frecuente,2025-10-19
+100,Alejandra Álvarez Flores,Tijuana,Frecuente,2025-11-30
+101,Valeria Ruiz Torres,Puebla,Nuevo,2023-11-14
+102,José Morales Herrera,Querétaro,Nuevo,2026-06-09
+103,Diego Rodríguez Ramírez,Guadalajara,Frecuente,2023-07-03
+104,Luis Ortiz Vázquez,León,Nuevo,2024-09-09
+105,Ana Torres Medina,Guadalajara,Frecuente,2024-06-03
+106,Renata Díaz Aguilar,Monterrey,Nuevo,2026-05-15
+107,Alejandra Castillo Castillo,Ciudad de México,Nuevo,2026-06-02
+108,Karla Rodríguez Gómez,Monterrey,Nuevo,2024-05-28
+109,Valeria López Aguilar,Ciudad de México,Nuevo,2024-03-24
+110,Lucía Flores Ruiz,León,Nuevo,2026-10-19
+111,Fernando Aguilar Ramos,León,Nuevo,2025-05-16
+112,José Castillo Herrera,Querétaro,VIP,2024-12-29
+113,Daniela Torres Cruz,Ciudad de México,Frecuente,2025-08-25
+114,Karla Vázquez Flores,Tijuana,Nuevo,2023-07-03
+115,Ricardo Ortiz Cruz,Monterrey,Nuevo,2026-09-08
+116,Mariana González Rodríguez,Ciudad de México,VIP,2024-04-06
+117,Valeria Aguilar Morales,Querétaro,Nuevo,2024-10-12
+118,Karla Castillo Herrera,Mérida,Nuevo,2025-06-22
+119,Laura Ruiz Gutiérrez,Ciudad de México,Frecuente,2023-05-08
+120,Daniela Morales Díaz,Mérida,Nuevo,2026-06-14
+121,Pablo García Cruz,Monterrey,Frecuente,2025-06-06
+122,Daniela Rodríguez Vázquez,Mérida,Nuevo,2023-03-22
+123,Renata Gutiérrez Ruiz,Tijuana,Nuevo,2024-01-13
+124,Raúl Flores Reyes,Ciudad de México,Frecuente,2025-06-29
+125,Andrés Reyes Aguilar,Puebla,Nuevo,2024-12-25
+126,Jorge Torres Jiménez,Puebla,Nuevo,2026-07-29
+127,Renata Herrera Álvarez,Monterrey,Frecuente,2025-07-03
+128,Alejandra Pérez Aguilar,Guadalajara,Nuevo,2024-05-22
+129,María Cruz Torres,Ciudad de México,Frecuente,2026-05-26
+130,Karla Mendoza Ruiz,Monterrey,Frecuente,2026-05-17
+131,Fernando López Chávez,Monterrey,Frecuente,2024-06-02
+132,Emilio Sánchez Aguilar,Ciudad de México,Nuevo,2025-02-21
+133,Daniela Sánchez Álvarez,Ciudad de México,Nuevo,2023-10-24
+134,Jorge González García,Puebla,Frecuente,2026-01-12
+135,Luis Sánchez Jiménez,Ciudad de México,Nuevo,2026-07-23
+136,Fernanda Ramos Romero,Tijuana,VIP,2025-12-25
+137,María Reyes Vázquez,Ciudad de México,Nuevo,2023-12-12
+138,Iván Mendoza Gutiérrez,Ciudad de México,Nuevo,2026-04-28
+139,Jorge Ortiz Ortiz,Guadalajara,Nuevo,2025-07-05
+140,Ricardo Jiménez Morales,Puebla,Frecuente,2025-11-06
+141,Sofía González Mendoza,León,Nuevo,2024-05-01
+142,Sergio García Herrera,Ciudad de México,Nuevo,2024-07-26
+143,Emilio Ramos Romero,Monterrey,Nuevo,2025-06-26
+144,Iván Martínez Romero,Ciudad de México,VIP,2023-05-12
+145,Valeria Sánchez Pérez,Tijuana,Nuevo,2025-10-02
+146,Renata Ortiz Torres,Monterrey,Frecuente,2026-07-31
+147,Andrés Hernández Díaz,Guadalajara,Nuevo,2026-06-06
+148,Sofía Medina Ramos,Puebla,Nuevo,2023-09-27
+149,José Reyes González,Monterrey,Frecuente,2023-08-11
+150,Renata Reyes Aguilar,Guadalajara,Nuevo,2024-09-30
+151,Héctor Díaz Ruiz,Guadalajara,VIP,2025-02-02
+152,Fernando Romero Herrera,Puebla,Frecuente,2024-05-07
+153,Andrés Ruiz Chávez,Ciudad de México,Nuevo,2026-09-28
+154,Alejandra Herrera Torres,Ciudad de México,Frecuente,2025-05-04
+155,Valeria Chávez Medina,Monterrey,Nuevo,2026-05-21
+156,Mariana Reyes Herrera,León,VIP,2025-10-18
+157,Laura Castillo Ramos,Ciudad de México,Nuevo,2024-06-07
+158,Gabriela Reyes Ramírez,Monterrey,Frecuente,2025-07-30
+159,Emilio Sánchez Chávez,Ciudad de México,Nuevo,2023-09-22
+160,Raúl Ramírez Romero,Ciudad de México,VIP,2025-05-20
+161,Emilio Torres Jiménez,Monterrey,Nuevo,2023-09-17
+162,Raúl Sánchez Ramírez,Guadalajara,Nuevo,2026-08-21
+163,Andrés López Ortiz,León,Nuevo,2026-01-05
+164,Daniela Sánchez Ramírez,Querétaro,Frecuente,2025-08-15
+165,Fernando Flores Herrera,Guadalajara,Nuevo,2024-10-25
+166,Mariana López González,Ciudad de México,Nuevo,2024-04-30
+167,Carlos Sánchez Morales,Ciudad de México,Nuevo,2023-11-30
+168,Sergio González Ortiz,Ciudad de México,Frecuente,2024-06-23
+169,Jorge López Vázquez,Ciudad de México,Nuevo,2026-01-27
+170,Valeria Flores Díaz,Guadalajara,Frecuente,2025-07-31
+171,Andrés Vázquez Hernández,Mérida,Nuevo,2025-03-22
+172,Jorge Chávez Vázquez,Querétaro,Frecuente,2023-05-29
+173,Ricardo Herrera Romero,Tijuana,VIP,2025-02-13
+174,Diego Ortiz García,Ciudad de México,Frecuente,2025-08-22
+175,Camila Herrera Romero,Puebla,Nuevo,2023-05-04
+176,Diego Morales Jiménez,Mérida,Nuevo,2025-02-07
+177,Ana Gómez Cruz,Ciudad de México,Nuevo,2024-04-01
+178,Emilio Morales Ramos,Tijuana,Nuevo,2023-11-06
+179,Iván Chávez Vázquez,Ciudad de México,Frecuente,2025-03-15
+180,Mariana Castillo Castillo,Ciudad de México,Frecuente,2024-01-28
+181,Mariana Álvarez Ruiz,Querétaro,VIP,2025-07-22
+182,Iván Sánchez Jiménez,Guadalajara,Nuevo,2025-02-22
+183,Sofía Ramírez Vázquez,Ciudad de México,Frecuente,2023-02-08
+184,Gabriela García Morales,Puebla,Nuevo,2026-03-09
+185,Fernando Aguilar Aguilar,Querétaro,Frecuente,2024-03-18
+186,Renata Morales Castillo,Puebla,Nuevo,2025-09-06
+187,Laura Chávez Reyes,Monterrey,Nuevo,2025-04-02
+188,Lucía González Ruiz,Mérida,Frecuente,2023-06-30
+189,Mariana García Medina,Ciudad de México,Frecuente,2025-08-21
+190,Ricardo Gutiérrez Gutiérrez,Ciudad de México,VIP,2025-05-16
+191,Karla García López,Guadalajara,Frecuente,2023-06-09
+192,Raúl Vázquez González,Monterrey,Nuevo,2023-04-15
+193,Camila Reyes Pérez,Monterrey,Nuevo,2026-02-05
+194,Luis Ramírez Morales,Guadalajara,Frecuente,2023-03-20
+195,Fernando Rodríguez Reyes,Ciudad de México,Nuevo,2026-01-23
+196,Fernando Flores Romero,Guadalajara,Nuevo,2026-08-13
+197,Iván Morales Ramírez,Ciudad de México,VIP,2026-02-28
+198,Emilio Chávez Vázquez,Ciudad de México,VIP,2026-03-08
+199,Miguel Chávez López,Mérida,Nuevo,2026-08-05
+200,Gabriela García Castillo,Monterrey,VIP,2024-09-15
+201,Mariana Hernández Gómez,Tijuana,Nuevo,2026-08-02
+202,Sofía Mendoza López,Ciudad de México,Nuevo,2023-12-14
+203,Emilio Mendoza Hernández,Puebla,Frecuente,2024-01-03
+204,Emilio García Sánchez,Mérida,Nuevo,2026-08-19
+205,Jorge Chávez García,Ciudad de México,Nuevo,2023-10-15
+206,Fernanda González Sánchez,Mérida,Frecuente,2024-02-27
+207,Carlos Jiménez Aguilar,Ciudad de México,Nuevo,2024-07-08
+208,José Gutiérrez Rodríguez,Ciudad de México,Nuevo,2026-08-25
+209,Andrés Ortiz Ramírez,Monterrey,Nuevo,2026-01-17
+210,Emilio Gómez Pérez,Ciudad de México,Frecuente,2026-04-01
+211,Fernanda Ruiz Castillo,Ciudad de México,Frecuente,2024-11-28
+212,Sergio Martínez Romero,Guadalajara,Frecuente,2024-01-18
+213,Pablo Pérez Cruz,Tijuana,Nuevo,2024-10-22
+214,José Gutiérrez García,Ciudad de México,Frecuente,2025-10-24
+215,Lucía Cruz Gutiérrez,Ciudad de México,Nuevo,2026-03-01
+216,Karla Medina Morales,Monterrey,Nuevo,2023-02-01
+217,Ricardo Ortiz Rodríguez,Ciudad de México,Frecuente,2023-10-02
+218,María Gutiérrez Ortiz,Monterrey,Nuevo,2025-03-26
+219,Pablo Mendoza Sánchez,Ciudad de México,Nuevo,2026-10-24
+220,José Ortiz Romero,Puebla,Nuevo,2024-09-08
+221,Daniela Ramos Aguilar,Guadalajara,Nuevo,2025-05-06
+222,Fernanda Álvarez Martínez,Ciudad de México,Nuevo,2025-12-17
+223,Renata Gutiérrez Álvarez,Ciudad de México,VIP,2025-06-24
+224,Luis Gómez Díaz,Guadalajara,Nuevo,2025-03-28
+225,Valeria Aguilar Gómez,Puebla,Frecuente,2024-04-29
+226,María Torres Mendoza,Ciudad de México,Frecuente,2025-07-13
+227,Fernando García Ramos,Guadalajara,Nuevo,2024-06-26
+228,Valeria Chávez Jiménez,Ciudad de México,VIP,2026-07-02
+229,José Vázquez Gómez,Ciudad de México,Nuevo,2025-06-19
+230,Raúl Herrera Chávez,Querétaro,Nuevo,2025-10-04
+231,Andrés Ortiz González,Tijuana,Nuevo,2026-08-22
+232,Valeria Pérez Castillo,Monterrey,Nuevo,2023-02-27
+233,Héctor Mendoza Ramírez,Mérida,VIP,2024-11-15
+234,Fernanda Álvarez Medina,Tijuana,Nuevo,2023-07-19
+235,Mariana Romero Jiménez,León,Nuevo,2023-09-16
+236,Andrés Vázquez Chávez,León,Nuevo,2023-04-23
+237,Alejandra Gutiérrez Ramírez,Querétaro,Nuevo,2026-09-26
+238,Fernando Ramos Sánchez,León,VIP,2023-04-19
+239,Pablo Medina López,Guadalajara,Frecuente,2024-05-12
+240,Miguel Herrera Reyes,Puebla,Nuevo,2026-10-04
+241,Sofía Romero Reyes,Guadalajara,Nuevo,2024-05-22
+242,Diego Ruiz Aguilar,Guadalajara,Nuevo,2026-07-11
+243,Ricardo Flores García,Tijuana,Frecuente,2025-12-18
+244,Gabriela Ramos Flores,Ciudad de México,Nuevo,2026-03-05
+245,Laura Jiménez Rodríguez,León,Nuevo,2024-08-08
+246,Paola Álvarez Ramírez,Guadalajara,Nuevo,2025-06-14
+247,Fernando Ramírez Herrera,Guadalajara,Frecuente,2024-04-12
+248,Fernanda Ortiz Herrera,Guadalajara,Frecuente,2026-09-17
+249,Miguel Díaz García,Ciudad de México,Frecuente,2025-06-08
+250,Héctor Rodríguez López,Ciudad de México,Frecuente,2024-10-26
+251,Sofía Castillo Vázquez,Ciudad de México,Frecuente,2024-10-08
+252,Gabriela Díaz Romero,Puebla,Nuevo,2026-01-16
+253,Sofía Ortiz Jiménez,Ciudad de México,Nuevo,2023-08-04
+254,Raúl Ortiz Jiménez,Ciudad de México,Frecuente,2025-06-06
+255,Andrés Álvarez García,Ciudad de México,Nuevo,2026-05-01
+256,María Cruz Sánchez,Tijuana,Frecuente,2023-07-06
+257,Ricardo Ortiz Sánchez,Ciudad de México,Frecuente,2024-05-02
+258,Daniela Aguilar Gutiérrez,Mérida,Nuevo,2026-08-24
+259,Paola Jiménez Díaz,Monterrey,Nuevo,2025-08-31
+260,Héctor Gómez Vázquez,Ciudad de México,Frecuente,2025-06-02
+261,Alejandra Díaz Flores,León,Nuevo,2025-07-07
+262,Paola Ortiz Reyes,Ciudad de México,Frecuente,2025-06-06
+263,Miguel Cruz Ramírez,Ciudad de México,Nuevo,2025-11-24
+264,Sofía Martínez Castillo,Querétaro,Nuevo,2026-02-01
+265,Jorge Flores Martínez,Monterrey,Nuevo,2025-08-20
+266,Alejandra Díaz Romero,Monterrey,Frecuente,2024-05-02
+267,Sergio Pérez Rodríguez,Tijuana,Nuevo,2025-05-24
+268,Jorge Castillo Jiménez,Mérida,Nuevo,2024-06-07
+269,Miguel Castillo Gutiérrez,Ciudad de México,Frecuente,2025-06-27
+270,Emilio Torres Ruiz,Ciudad de México,Frecuente,2025-03-16
+271,Daniela Martínez Chávez,Ciudad de México,Frecuente,2024-07-12
+272,Jorge Cruz Sánchez,Monterrey,Nuevo,2024-07-23
+273,Paola Pérez Cruz,Puebla,Nuevo,2026-02-06
+274,Ana Ortiz Díaz,Ciudad de México,Nuevo,2024-08-16
+275,Carlos Ramírez Hernández,Puebla,Nuevo,2025-12-03
+276,Luis Díaz Cruz,León,Nuevo,2026-09-20
+277,Sergio González Mendoza,Ciudad de México,Nuevo,2024-05-07
+278,Camila Romero Jiménez,Puebla,Frecuente,2025-11-16
+279,José Ramos García,Ciudad de México,Nuevo,2026-09-04
+280,Diego Cruz Jiménez,Mérida,Frecuente,2025-08-25
+281,Gabriela Reyes Flores,Guadalajara,Frecuente,2023-05-09
+282,Laura Hernández Ramírez,Mérida,Nuevo,2026-09-06
+283,Camila Jiménez Martínez,Puebla,Nuevo,2023-11-04
+284,Pablo López Morales,Ciudad de México,Frecuente,2024-07-08
+285,Gabriela López Gutiérrez,Guadalajara,Nuevo,2025-06-28
+286,Raúl Aguilar Hernández,Guadalajara,Frecuente,2023-09-23
+287,Carlos González Álvarez,Puebla,Nuevo,2026-09-10
+288,Diego Cruz López,Monterrey,Nuevo,2024-08-16
+289,Sofía Martínez Díaz,Querétaro,Frecuente,2024-09-06
+290,Emilio Vázquez Ruiz,Ciudad de México,Nuevo,2026-07-10
+291,Fernanda Álvarez Ruiz,Ciudad de México,Nuevo,2025-07-14
+292,Sofía Romero Torres,Guadalajara,Nuevo,2025-06-01
+293,Ricardo Reyes Medina,Ciudad de México,Frecuente,2025-01-26
+294,Andrés Cruz Ramos,Monterrey,Frecuente,2024-03-08
+295,Diego Vázquez Cruz,Querétaro,VIP,2025-07-09
+296,Diego Ruiz Hernández,Ciudad de México,VIP,2023-04-15
+297,Fernanda Castillo Martínez,Querétaro,Frecuente,2024-12-20
+298,Emilio Rodríguez Mendoza,Ciudad de México,Nuevo,2025-01-24
+299,Jorge Ramírez Aguilar,Ciudad de México,Nuevo,2026-09-19
+300,María Pérez Sánchez,Mérida,Frecuente,2023-11-05
+301,Laura Díaz López,Ciudad de México,Nuevo,2026-02-12
+302,Laura García Vázquez,Ciudad de México,Nuevo,2025-01-28
+303,Andrés Ortiz Ruiz,Tijuana,VIP,2025-07-04
+304,Gabriela Cruz Hernández,Ciudad de México,Nuevo,2025-03-15
+305,Sofía Cruz Ortiz,Mérida,Nuevo,2025-09-08
+306,Daniela Ortiz Ramos,Ciudad de México,Nuevo,2026-01-11
+307,Andrés López Aguilar,Ciudad de México,VIP,2025-06-12
+308,Sofía Medina Ramírez,Ciudad de México,Frecuente,2025-06-30
+309,Renata Álvarez Mendoza,Monterrey,Frecuente,2025-04-09
+310,Diego Aguilar Álvarez,León,Nuevo,2024-08-07
+311,Lucía Rodríguez Vázquez,Querétaro,Frecuente,2026-05-11
+312,José Díaz Sánchez,Querétaro,Nuevo,2024-06-26
+313,Raúl González Medina,Guadalajara,VIP,2023-10-05
+314,Miguel Chávez González,Monterrey,Frecuente,2024-12-06
+315,María Hernández Pérez,Guadalajara,Frecuente,2025-01-04
+316,Renata Cruz Ruiz,Puebla,Nuevo,2026-05-28
+317,Alejandra Chávez Gutiérrez,Ciudad de México,Frecuente,2023-05-03
+318,Lucía Cruz Reyes,León,Nuevo,2026-04-17
+319,José Reyes Ortiz,Monterrey,VIP,2024-08-01
+320,Daniela Ortiz Morales,Guadalajara,Frecuente,2025-09-13
+321,Miguel Torres Díaz,Guadalajara,Nuevo,2026-01-28
+322,Gabriela Reyes López,León,Nuevo,2025-04-19
+323,Fernanda Hernández Herrera,Ciudad de México,Nuevo,2026-06-29
+324,Valeria Castillo Flores,Guadalajara,Frecuente,2024-07-05
+325,Fernanda Ramírez García,Querétaro,Nuevo,2023-09-13
+326,María Sánchez Aguilar,Puebla,Frecuente,2024-05-16
+327,Pablo Ramos Gutiérrez,Mérida,Frecuente,2024-02-05
+328,Diego García Romero,Ciudad de México,Frecuente,2026-08-29
+329,Karla Chávez Ramírez,León,Frecuente,2025-06-11
+330,Diego Hernández Romero,Ciudad de México,VIP,2025-11-01
+331,Emilio Pérez Jiménez,León,Nuevo,2023-09-18
+332,Héctor Mendoza Reyes,Monterrey,Frecuente,2025-12-02
+333,Lucía Ramírez Pérez,Ciudad de México,Nuevo,2026-06-22
+334,Diego Vázquez Mendoza,León,Nuevo,2025-09-12
+335,Pablo Jiménez López,Monterrey,VIP,2023-11-03
+336,Gabriela Gómez Vázquez,León,Nuevo,2024-04-01
+337,Fernando Flores Aguilar,Puebla,Nuevo,2025-07-05
+338,José Ramos Pérez,Querétaro,VIP,2024-03-30
+339,Fernando Vázquez Ortiz,Puebla,Nuevo,2026-07-01
+340,Gabriela Cruz Aguilar,León,Frecuente,2025-12-27
+341,Ricardo Chávez Romero,Guadalajara,Frecuente,2023-04-03
+342,Mariana Hernández Reyes,Tijuana,Frecuente,2024-12-23
+343,María Flores Ramírez,Puebla,Nuevo,2026-01-21
+344,Fernando Martínez Romero,Mérida,Frecuente,2025-11-29
+345,Ricardo Ramos Torres,Ciudad de México,Frecuente,2025-09-26
+346,Pablo García Aguilar,Guadalajara,VIP,2023-09-30
+347,Camila Díaz Reyes,Guadalajara,Frecuente,2024-06-10
+348,Valeria Hernández Rodríguez,Guadalajara,Nuevo,2026-04-17
+349,Héctor Gómez Ruiz,Monterrey,Frecuente,2025-12-16
+350,Emilio Jiménez Mendoza,Puebla,VIP,2023-09-23
+351,Andrés Romero Hernández,Querétaro,VIP,2023-03-28
+352,Jorge Ramírez Díaz,Ciudad de México,VIP,2024-09-07
+353,Carlos Medina Cruz,Ciudad de México,Nuevo,2025-12-01
+354,Andrés Herrera Ortiz,Mérida,Nuevo,2023-10-26
+355,Gabriela Martínez García,Puebla,Frecuente,2025-10-06
+356,Raúl Ruiz Álvarez,Ciudad de México,VIP,2025-10-06
+357,Sofía Ortiz Pérez,Monterrey,Nuevo,2026-07-13
+358,Daniela Díaz García,León,Nuevo,2025-07-02
+359,Mariana Vázquez López,Monterrey,Frecuente,2024-10-14
+360,Sofía Chávez Medina,Mérida,Nuevo,2025-03-03
+361,José Reyes Martínez,Ciudad de México,Frecuente,2025-10-10
+362,Raúl Chávez González,Guadalajara,Frecuente,2023-04-09
+363,Gabriela Medina Ortiz,Ciudad de México,Frecuente,2025-10-17
+364,Daniela Torres Ortiz,Puebla,Nuevo,2026-05-26
+365,Miguel Vázquez Chávez,Ciudad de México,Frecuente,2025-12-12
+366,Gabriela Jiménez Sánchez,Ciudad de México,Nuevo,2026-08-20
+367,Andrés Díaz González,Monterrey,Frecuente,2025-05-23
+368,Ricardo Rodríguez Medina,León,Nuevo,2024-10-07
+369,Fernanda Torres Castillo,Guadalajara,Frecuente,2023-07-08
+370,Iván González Ramos,Ciudad de México,Frecuente,2024-09-24
+371,María Ramírez Romero,Monterrey,Nuevo,2024-03-15
+372,Renata Ramos Vázquez,Ciudad de México,Nuevo,2023-12-06
+373,Fernando Medina Álvarez,Guadalajara,Nuevo,2025-12-15
+374,Héctor Ramírez Chávez,Ciudad de México,Frecuente,2024-07-22
+375,Ana Cruz Castillo,Puebla,VIP,2023-09-04
+376,Daniela Chávez Gutiérrez,León,Nuevo,2023-02-28
+377,Diego Aguilar Jiménez,Querétaro,VIP,2025-06-25
+378,Camila González Reyes,Ciudad de México,Nuevo,2023-07-08
+379,Mariana Jiménez Gómez,Monterrey,Nuevo,2026-02-18
+380,Fernando Díaz Romero,Puebla,Nuevo,2025-08-24
+381,Mariana Morales Reyes,Ciudad de México,Nuevo,2023-06-26
+382,Lucía Flores Ramos,Tijuana,Nuevo,2024-11-28
+383,Jorge Ortiz Sánchez,Ciudad de México,Nuevo,2026-01-27
+384,Diego Morales Sánchez,Querétaro,VIP,2024-12-01
+385,Camila Romero Vázquez,Monterrey,Nuevo,2023-07-13
+386,Luis Flores Castillo,Monterrey,Nuevo,2024-01-29
+387,Gabriela Ortiz Medina,León,Frecuente,2025-08-21
+388,Renata Morales Morales,Tijuana,Nuevo,2024-05-10
+389,Karla Álvarez Chávez,Guadalajara,VIP,2024-06-19
+390,Raúl González Jiménez,Guadalajara,Frecuente,2024-08-24
+391,Luis González Torres,Mérida,VIP,2024-03-10
+392,Diego Flores Ramos,Ciudad de México,Frecuente,2024-08-08
+393,José Ramos Ramos,Ciudad de México,Nuevo,2026-02-05
+394,Andrés Martínez Torres,León,Nuevo,2026-01-12
+395,Lucía Reyes García,Guadalajara,Frecuente,2023-10-18
+396,Alejandra González Vázquez,Puebla,Nuevo,2026-06-27
+397,Camila Mendoza González,Puebla,Nuevo,2023-03-11
+398,María Jiménez Álvarez,Ciudad de México,Frecuente,2023-07-16
+399,Miguel Flores Ruiz,Ciudad de México,Nuevo,2024-10-01
+400,Sergio Morales Mendoza,Monterrey,Nuevo,2026-06-06
+401,María Ramos Flores,Puebla,Frecuente,2024-03-20
+402,Camila Aguilar Ramos,Ciudad de México,Frecuente,2026-02-08
+403,Mariana Morales Flores,Ciudad de México,Nuevo,2023-10-09
+404,Raúl Ortiz Herrera,Querétaro,Frecuente,2023-08-16
+405,Emilio Jiménez Ramos,Monterrey,Nuevo,2023-06-27
+406,Mariana Hernández Ruiz,Ciudad de México,VIP,2025-09-21
+407,María Sánchez Mendoza,Mérida,VIP,2024-02-11
+408,Karla Medina Cruz,Monterrey,Nuevo,2025-03-07
+409,Sofía Castillo López,Monterrey,Nuevo,2026-08-15
+410,Valeria Martínez Romero,Guadalajara,Nuevo,2024-12-13
+411,Raúl Ortiz Ramos,Mérida,Nuevo,2024-06-25
+412,José Reyes Pérez,Ciudad de México,Nuevo,2024-10-22
+413,Sergio Cruz Herrera,Tijuana,Nuevo,2026-10-09
+414,Ana Hernández Flores,Puebla,Frecuente,2025-09-03
+415,Renata Hernández Cruz,Monterrey,Nuevo,2026-05-29
+416,Paola Gómez Vázquez,Ciudad de México,Nuevo,2025-03-31
+417,Carlos Sánchez Torres,Ciudad de México,Frecuente,2024-02-07
+418,Valeria Gutiérrez Aguilar,Puebla,Frecuente,2023-06-10
+419,Renata Pérez Pérez,Ciudad de México,VIP,2025-06-18
+420,Laura López Ruiz,Ciudad de México,Nuevo,2026-10-20
+421,Camila Morales Ruiz,Querétaro,Frecuente,2026-04-05
+422,Karla Sánchez Jiménez,Puebla,Nuevo,2025-03-03
+423,Lucía Gutiérrez González,Monterrey,Nuevo,2025-12-15
+424,Sofía Reyes Mendoza,Monterrey,Nuevo,2024-05-26
+425,Miguel Reyes Ramírez,Puebla,Frecuente,2025-03-27
+426,Karla García Herrera,Guadalajara,Frecuente,2025-11-04
+427,Renata Reyes Herrera,Puebla,Nuevo,2024-08-05
+428,Daniela Aguilar Díaz,Guadalajara,Frecuente,2024-09-23
+429,Laura López Reyes,Tijuana,Nuevo,2024-02-10
+430,Paola Gutiérrez Cruz,Tijuana,Nuevo,2025-04-11
+431,Raúl Vázquez Ortiz,Puebla,Nuevo,2024-11-03
+432,Miguel Reyes Ramos,Ciudad de México,VIP,2024-03-14
+433,Daniela Rodríguez Morales,Querétaro,Frecuente,2025-04-15
+434,Camila Jiménez Martínez,Querétaro,VIP,2023-12-15
+435,Sofía Morales Gutiérrez,Monterrey,Nuevo,2025-07-23
+436,Paola Gutiérrez Cruz,Puebla,VIP,2024-10-06
+437,Sergio Cruz García,Monterrey,Nuevo,2024-04-06
+438,Pablo Aguilar Morales,Monterrey,Nuevo,2026-01-11
+439,Miguel García Gutiérrez,Ciudad de México,VIP,2024-02-22
+440,Camila Aguilar Romero,Querétaro,Nuevo,2026-10-28
+441,Alejandra Hernández Medina,Ciudad de México,Frecuente,2024-02-07
+442,Fernanda Castillo Jiménez,Guadalajara,Nuevo,2026-04-10
+443,Pablo Herrera Herrera,Guadalajara,Frecuente,2023-11-01
+444,Daniela Romero Álvarez,Guadalajara,Frecuente,2026-02-17
+445,Sofía Ruiz Álvarez,Ciudad de México,Frecuente,2024-06-04
+446,Paola Sánchez Mendoza,Monterrey,Nuevo,2025-04-03
+447,Jorge Ruiz Ramírez,Ciudad de México,Nuevo,2025-11-05
+448,Karla Romero Castillo,Puebla,Nuevo,2026-01-16
+449,Emilio Aguilar Aguilar,Mérida,Nuevo,2026-08-05
+450,Pablo González Mendoza,Mérida,Frecuente,2024-12-15
+451,José Herrera Mendoza,Monterrey,Nuevo,2024-07-22
+452,Raúl Hernández Cruz,Ciudad de México,Frecuente,2024-03-24
+453,Renata Reyes Hernández,Querétaro,VIP,2024-11-17
+454,Diego Gómez Castillo,Ciudad de México,Nuevo,2023-08-29
+455,Carlos López Medina,Guadalajara,Frecuente,2025-09-11
+456,Daniela Flores Castillo,Guadalajara,Nuevo,2026-06-24
+457,Valeria Pérez Rodríguez,Mérida,Nuevo,2026-10-21
+458,Carlos Álvarez Díaz,Ciudad de México,Frecuente,2024-02-26
+459,Iván Gómez Torres,Tijuana,VIP,2023-02-24
+460,Héctor Medina Ramírez,Ciudad de México,Nuevo,2025-10-03
+461,Pablo Pérez Ramírez,Monterrey,VIP,2024-03-20
+462,Lucía Chávez Jiménez,Puebla,Nuevo,2026-09-01
+463,Renata Cruz Castillo,Puebla,Nuevo,2024-03-26
+464,Camila Flores Álvarez,Tijuana,Frecuente,2025-12-17
+465,José Reyes López,Querétaro,Frecuente,2025-10-21
+466,Carlos Romero Sánchez,Ciudad de México,Nuevo,2026-03-19
+467,Camila Aguilar Castillo,Ciudad de México,VIP,2023-12-23
+468,Karla Morales Ramos,Ciudad de México,Nuevo,2023-01-07
+469,Renata Díaz Gómez,Monterrey,VIP,2024-07-22
+470,María Álvarez Morales,Ciudad de México,VIP,2023-02-14
+471,Ana Ramírez Díaz,Monterrey,Frecuente,2025-10-23
+472,José Reyes Gómez,Ciudad de México,Frecuente,2026-01-11
+473,Karla Castillo Aguilar,Ciudad de México,Nuevo,2026-01-26
+474,Miguel Gutiérrez Morales,Tijuana,VIP,2026-07-01
+475,Pablo Mendoza Gómez,Querétaro,Nuevo,2026-09-26
+476,José Aguilar Sánchez,Ciudad de México,Nuevo,2024-06-26
+477,Gabriela García Ruiz,Puebla,Nuevo,2024-06-14
+478,Iván Díaz Flores,Monterrey,Frecuente,2026-03-14
+479,Lucía Ruiz Sánchez,Ciudad de México,Nuevo,2024-05-26
+480,Raúl López Mendoza,Guadalajara,Nuevo,2026-08-17
+481,Pablo Reyes Medina,Tijuana,Frecuente,2024-05-22
+482,Sergio Cruz Mendoza,Monterrey,Nuevo,2026-07-28
+483,Valeria Martínez González,Ciudad de México,Frecuente,2025-12-08
+484,Luis Hernández Cruz,Guadalajara,Nuevo,2024-05-24
+485,Gabriela Martínez Martínez,Monterrey,Nuevo,2024-08-24
+486,Sofía Herrera Díaz,Guadalajara,Frecuente,2023-05-11
+487,Carlos Morales Reyes,Mérida,Frecuente,2024-11-14
+488,Paola Aguilar Castillo,Tijuana,Nuevo,2025-01-14
+489,Sergio Díaz Vázquez,Puebla,Frecuente,2023-12-19
+490,Diego Castillo Castillo,Puebla,Nuevo,2025-02-04
+491,Carlos Herrera Vázquez,León,Nuevo,2025-07-24
+492,Raúl Martínez Chávez,Ciudad de México,Nuevo,2025-12-07
+493,Gabriela Ruiz Vázquez,Monterrey,Nuevo,2026-10-11
+494,Miguel Hernández Ortiz,Tijuana,Frecuente,2025-07-09
+495,Paola Rodríguez Reyes,Mérida,VIP,2024-07-07
+496,Andrés Sánchez Ramos,Guadalajara,Frecuente,2024-06-08
+497,Paola Martínez Aguilar,Monterrey,Frecuente,2026-05-08
+498,Paola Díaz Herrera,Ciudad de México,Frecuente,2025-09-05
+499,Raúl Gómez Hernández,Ciudad de México,Nuevo,2026-05-28
+500,Ricardo Ramírez Rodríguez,Querétaro,Frecuente,2025-11-06

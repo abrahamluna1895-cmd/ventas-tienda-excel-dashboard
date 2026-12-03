@@ -1,0 +1,21 @@
+﻿tipo,valor
+categoria,Electrónica
+categoria,Hogar
+categoria,Ropa
+categoria,Deportes
+categoria,Belleza
+categoria,Juguetes
+canal,Web
+canal,App
+canal,Marketplace
+estado,Entregado
+estado,Cancelado
+estado,En proceso
+motivo,Talla incorrecta
+motivo,Defecto de fábrica
+motivo,Llegó dañado
+motivo,No era lo esperado
+motivo,Llegó tarde
+segmento,Nuevo
+segmento,Frecuente
+segmento,VIP

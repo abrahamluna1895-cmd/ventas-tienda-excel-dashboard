@@ -1,0 +1,574 @@
+﻿id,pedido_id,producto_id,fecha,motivo
+1,2,30,2025-11-12,Talla incorrecta
+2,18,32,2025-11-27,No era lo esperado
+3,19,36,17/11/2025,No era lo esperado
+4,30,57,05/11/2025,Llegó dañado
+5,33,9,2025-11-14,Llegó dañado
+6,38,30,08-nov-2025,Llegó dañado
+7,40,11,29/11/2025,Llegó dañado
+8,45,11,14-nov-2025,Defecto de fábrica
+9,56,10,2025-11-30,Defecto de fábrica
+10,72,37,29-nov-2025,Llegó tarde
+11,80,5,2025-11-24,Defecto de fábrica
+12,84,5,21/11/2025,Defecto de fábrica
+13,87,8,11/11/2025,No era lo esperado
+14,102,57,2025-11-21,Defecto de fábrica
+15,106,11,01-dic-2025,Llegó dañado
+16,133,37,2025-11-26,Defecto de fábrica
+17,155,2,20/11/2025,Llegó tarde
+18,156,32,20 de noviembre de 2025,Llegó dañado
+19,157,8,30 de noviembre de 2025,No era lo esperado
+20,162,11,2025-11-12,Llegó dañado
+21,177,52,2025-12-04,Defecto de fábrica
+22,185,40,2025-11-21,Llegó dañado
+23,193,34,2025-11-19,Llegó dañado
+24,213,11,11 de diciembre de 2025,Llegó tarde
+25,226,24,27-nov-2025,No era lo esperado
+26,228,11,29 de noviembre de 2025,No era lo esperado
+27,239,11,23/11/2025,Llegó dañado
+28,243,11,2025-12-02,Llegó dañado
+29,247,24,2025-11-18,Defecto de fábrica
+30,251,5,20/11/2025,Llegó dañado
+31,260,32,2025-11-22,No era lo esperado
+32,272,5,02/12/2025,No era lo esperado
+33,273,37,2025-12-06,No era lo esperado
+34,275,36,2025-12-06,Talla incorrecta
+35,286,11,01-dic-2025,No era lo esperado
+36,295,7,08/12/2025,Llegó dañado
+37,312,5,28/11/2025,Llegó dañado
+38,312,11,2025-12-16,Llegó dañado
+39,320,60,2025-11-29,No era lo esperado
+40,321,40,2025-11-22,No era lo esperado
+41,322,25,12/12/2025,Talla incorrecta
+42,323,25,23/11/2025,Talla incorrecta
+43,338,11,2025-12-13,No era lo esperado
+44,353,5,04/12/2025,No era lo esperado
+45,371,5,2025-12-06,Defecto de fábrica
+46,377,11,2025-12-10,No era lo esperado
+47,397,11,18/12/2025,Defecto de fábrica
+48,427,11,2025-11-25,Llegó dañado
+49,435,9,19 de diciembre de 2025,Llegó dañado
+50,445,26,2025-11-30,Talla incorrecta
+51,458,11,29/11/2025,Defecto de fábrica
+52,468,50,02/12/2025,No era lo esperado
+53,469,5,2025-12-07,No era lo esperado
+54,478,11,28-nov-2025,Llegó dañado
+55,493,30,14/12/2025,Talla incorrecta
+56,508,25,2025-12-23,Talla incorrecta
+57,508,5,23/12/2025,Defecto de fábrica
+58,516,10,22-dic-2025,Defecto de fábrica
+59,524,22,2025-12-23,No era lo esperado
+60,528,9,12 de diciembre de 2025,Llegó dañado
+61,552,50,12/12/2025,Defecto de fábrica
+62,552,9,13-dic-2025,Defecto de fábrica
+63,555,11,22/12/2025,No era lo esperado
+64,557,40,2025-12-13,No era lo esperado
+65,564,36,22/12/2025,No era lo esperado
+66,568,27,11-dic-2025,Defecto de fábrica
+67,581,16,2025-12-26,Defecto de fábrica
+68,606,5,5 de diciembre de 2025,Llegó tarde
+69,609,22,17 de diciembre de 2025,Talla incorrecta
+70,619,10,2025-12-22,No era lo esperado
+71,621,48,2025-12-14,Defecto de fábrica
+72,632,5,2025-12-23,Defecto de fábrica
+73,634,34,2025-12-09,No era lo esperado
+74,641,25,19 de diciembre de 2025,No era lo esperado
+75,643,11,2026-01-01,Llegó dañado
+76,656,18,30 de diciembre de 2025,Llegó dañado
+77,663,11,2025-12-14,Defecto de fábrica
+78,665,33,2026-01-02,Llegó tarde
+79,669,9,2025-12-31,No era lo esperado
+80,678,11,2025-12-12,Llegó dañado
+81,682,11,2026-01-02,Llegó dañado
+82,688,5,2025-12-22,Defecto de fábrica
+83,692,50,2025-12-22,No era lo esperado
+84,716,5,02-ene-2026,Defecto de fábrica
+85,716,11,2025-12-14,Llegó dañado
+86,718,1,28/12/2025,No era lo esperado
+87,718,11,02/01/2026,Defecto de fábrica
+88,719,5,23/12/2025,Defecto de fábrica
+89,744,5,2 de enero de 2026,Defecto de fábrica
+90,747,6,2025-12-27,Defecto de fábrica
+91,761,4,19/12/2025,Llegó dañado
+92,787,5,07-ene-2026,Llegó dañado
+93,803,29,07-ene-2026,Talla incorrecta
+94,815,11,2025-12-16,Defecto de fábrica
+95,830,11,01-ene-2026,Defecto de fábrica
+96,832,37,2025-12-28,Talla incorrecta
+97,874,11,01-ene-2026,Defecto de fábrica
+98,876,5,2025-12-23,Defecto de fábrica
+99,881,10,2025-12-23,Defecto de fábrica
+100,909,37,2026-01-01,No era lo esperado
+101,909,36,29-dic-2025,Defecto de fábrica
+102,917,11,2026-01-06,No era lo esperado
+103,929,37,2026-01-07,Talla incorrecta
+104,934,9,01/01/2026,Llegó dañado
+105,951,5,2026-01-08,No era lo esperado
+106,953,5,2026-01-05,Llegó dañado
+107,954,5,2025-12-30,Defecto de fábrica
+108,954,18,7 de enero de 2026,Llegó dañado
+109,962,11,06-ene-2026,No era lo esperado
+110,967,25,2025-12-26,Talla incorrecta
+111,973,25,07/01/2026,Talla incorrecta
+112,977,39,05/01/2026,No era lo esperado
+113,990,33,2025-12-24,No era lo esperado
+114,994,5,2026-01-16,No era lo esperado
+115,995,9,23-dic-2025,Defecto de fábrica
+116,1000,11,31/12/2025,Llegó dañado
+117,1010,5,2026-01-03,Llegó dañado
+118,1014,9,29/12/2025,Llegó dañado
+119,1026,36,2026-01-18,Defecto de fábrica
+120,1038,25,2026-01-18,Talla incorrecta
+121,1039,24,19-ene-2026,No era lo esperado
+122,1049,5,2026-01-09,Defecto de fábrica
+123,1056,10,29/12/2025,Llegó dañado
+124,1058,11,2026-01-07,Llegó dañado
+125,1058,1,31/12/2025,Llegó dañado
+126,1062,30,10 de enero de 2026,Talla incorrecta
+127,1085,22,2026-01-19,No era lo esperado
+128,1086,11,2026-01-08,Defecto de fábrica
+129,1124,8,24/01/2026,No era lo esperado
+130,1146,7,10/01/2026,Llegó dañado
+131,1150,11,2026-01-13,Llegó dañado
+132,1154,29,2026-01-02,No era lo esperado
+133,1165,3,2026-01-09,Defecto de fábrica
+134,1166,5,2026-01-06,Llegó dañado
+135,1172,36,26/01/2026,Llegó dañado
+136,1174,51,11-ene-2026,Llegó tarde
+137,1181,25,2026-01-10,No era lo esperado
+138,1186,25,2026-01-25,No era lo esperado
+139,1187,29,24-ene-2026,Talla incorrecta
+140,1191,5,2025-12-31,Defecto de fábrica
+141,1193,5,18-ene-2026,Defecto de fábrica
+142,1201,5,25 de enero de 2026,Llegó dañado
+143,1223,36,22/01/2026,Llegó dañado
+144,1224,2,03/01/2026,Defecto de fábrica
+145,1225,5,2026-01-25,Llegó dañado
+146,1226,1,25-ene-2026,No era lo esperado
+147,1253,57,2026-01-17,Defecto de fábrica
+148,1254,9,2026-01-14,No era lo esperado
+149,1279,11,14-ene-2026,Defecto de fábrica
+150,1291,11,21/01/2026,Defecto de fábrica
+151,1297,5,2026-01-18,No era lo esperado
+152,1312,15,2026-01-15,Llegó dañado
+153,1314,36,2026-01-27,No era lo esperado
+154,1331,8,19/01/2026,Llegó dañado
+155,1332,5,2026-01-26,No era lo esperado
+156,1336,27,12/01/2026,Talla incorrecta
+157,1342,7,23 de enero de 2026,Llegó dañado
+158,1351,32,2026-02-07,Llegó tarde
+159,1357,5,3 de febrero de 2026,Defecto de fábrica
+160,1361,2,2026-02-04,Defecto de fábrica
+161,1366,11,2026-02-02,Defecto de fábrica
+162,1373,60,2026-02-02,No era lo esperado
+163,1387,11,15/01/2026,Llegó dañado
+164,1394,10,19 de enero de 2026,Llegó dañado
+165,1407,5,2026-02-10,No era lo esperado
+166,1407,9,2026-01-20,No era lo esperado
+167,1411,11,2026-02-01,Llegó dañado
+168,1417,36,2026-02-05,No era lo esperado
+169,1418,25,2026-02-08,Talla incorrecta
+170,1419,5,2026-01-31,Llegó dañado
+171,1420,9,20/01/2026,Defecto de fábrica
+172,1428,30,2026-02-06,Talla incorrecta
+173,1431,5,2026-01-30,No era lo esperado
+174,1474,37,18-feb-2026,Defecto de fábrica
+175,1482,11,03/02/2026,Llegó dañado
+176,1486,2,2026-02-02,Llegó dañado
+177,1489,25,14/02/2026,Defecto de fábrica
+178,1495,5,11-feb-2026,Defecto de fábrica
+179,1515,57,14/02/2026,No era lo esperado
+180,1521,9,16/02/2026,Llegó dañado
+181,1523,4,2026-02-17,No era lo esperado
+182,1529,11,2026-02-23,Llegó dañado
+183,1539,57,15/02/2026,Llegó dañado
+184,1541,36,2026-02-16,Llegó dañado
+185,1543,32,2026-02-13,Talla incorrecta
+186,1553,3,2026-02-26,Defecto de fábrica
+187,1556,7,2026-02-07,Defecto de fábrica
+188,1560,11,02/02/2026,No era lo esperado
+189,1561,11,2026-02-18,No era lo esperado
+190,1562,50,2026-02-27,No era lo esperado
+191,1579,36,24-feb-2026,Defecto de fábrica
+192,1594,30,13/02/2026,Talla incorrecta
+193,1641,1,2026-02-15,Defecto de fábrica
+194,1652,4,2026-02-12,No era lo esperado
+195,1657,11,2026-02-21,Llegó dañado
+196,1664,43,2026-03-01,No era lo esperado
+197,1695,14,2026-03-05,Llegó dañado
+198,1711,9,24 de febrero de 2026,Llegó dañado
+199,1717,9,09/03/2026,Llegó dañado
+200,1720,60,2026-02-23,Defecto de fábrica
+201,1742,11,02-mar-2026,Llegó dañado
+202,1759,50,2026-03-07,No era lo esperado
+203,1761,52,2026-03-05,Llegó dañado
+204,1779,5,2026-02-25,Defecto de fábrica
+205,1780,5,28-feb-2026,Llegó dañado
+206,1802,11,24-feb-2026,Llegó dañado
+207,1810,11,2026-02-26,Llegó dañado
+208,1811,9,2026-03-19,Defecto de fábrica
+209,1837,40,16/03/2026,Llegó tarde
+210,1869,5,2026-03-11,Defecto de fábrica
+211,1873,38,11/03/2026,Llegó dañado
+212,1874,25,2026-03-20,Talla incorrecta
+213,1875,35,2026-03-02,Talla incorrecta
+214,1882,9,2026-03-22,Llegó dañado
+215,1898,5,2026-03-05,Llegó tarde
+216,1909,5,2026-03-10,No era lo esperado
+217,1924,11,10-mar-2026,Defecto de fábrica
+218,1932,14,22/03/2026,Llegó dañado
+219,1938,37,2026-03-31,Talla incorrecta
+220,1944,5,26 de marzo de 2026,Llegó dañado
+221,1952,34,16-mar-2026,Talla incorrecta
+222,1954,9,16/03/2026,No era lo esperado
+223,1954,11,4 de abril de 2026,Defecto de fábrica
+224,1971,53,14-mar-2026,Defecto de fábrica
+225,1977,5,15 de marzo de 2026,No era lo esperado
+226,1979,2,18/03/2026,No era lo esperado
+227,1979,5,04-abr-2026,Defecto de fábrica
+228,2012,16,28 de marzo de 2026,Defecto de fábrica
+229,2014,50,04-abr-2026,No era lo esperado
+230,2019,30,29-mar-2026,Defecto de fábrica
+231,2025,11,2026-03-18,No era lo esperado
+232,2026,34,2026-03-24,Llegó dañado
+233,2036,11,25-mar-2026,Defecto de fábrica
+234,2051,5,30-mar-2026,Defecto de fábrica
+235,2051,25,2026-03-27,Defecto de fábrica
+236,2052,24,2026-03-19,No era lo esperado
+237,2055,30,2026-04-01,No era lo esperado
+238,2055,37,2026-04-11,No era lo esperado
+239,2064,57,24-mar-2026,Defecto de fábrica
+240,2065,22,2026-04-10,No era lo esperado
+241,2068,5,2026-04-03,No era lo esperado
+242,2078,57,2026-03-22,No era lo esperado
+243,2092,50,23-mar-2026,Llegó dañado
+244,2104,5,2026-04-03,Llegó dañado
+245,2122,21,2026-04-18,Defecto de fábrica
+246,2124,50,09/04/2026,No era lo esperado
+247,2135,36,23/03/2026,Defecto de fábrica
+248,2137,37,2026-03-29,No era lo esperado
+249,2147,11,2026-04-03,No era lo esperado
+250,2174,36,2026-04-17,Defecto de fábrica
+251,2178,11,2026-03-29,Llegó dañado
+252,2187,36,19 de abril de 2026,Llegó dañado
+253,2191,5,2 de abril de 2026,No era lo esperado
+254,2194,9,08/04/2026,Llegó dañado
+255,2194,5,02/04/2026,Llegó dañado
+256,2197,22,2026-04-04,No era lo esperado
+257,2221,5,2026-04-03,Defecto de fábrica
+258,2223,24,30 de marzo de 2026,Talla incorrecta
+259,2237,11,2026-04-24,Defecto de fábrica
+260,2238,1,31/03/2026,Defecto de fábrica
+261,2242,28,22/04/2026,No era lo esperado
+262,2260,30,2026-04-21,Llegó tarde
+263,2261,2,2026-04-23,Defecto de fábrica
+264,2271,5,25/04/2026,No era lo esperado
+265,2271,16,2026-04-18,Llegó dañado
+266,2272,5,09-abr-2026,Defecto de fábrica
+267,2295,11,18/04/2026,Defecto de fábrica
+268,2300,36,17-abr-2026,No era lo esperado
+269,2304,11,17-abr-2026,No era lo esperado
+270,2314,5,2026-04-14,Defecto de fábrica
+271,2319,30,2026-05-04,Talla incorrecta
+272,2329,9,14-abr-2026,No era lo esperado
+273,2334,7,11/04/2026,Defecto de fábrica
+274,2340,5,14-abr-2026,No era lo esperado
+275,2341,10,2026-05-04,Defecto de fábrica
+276,2341,50,12 de abril de 2026,No era lo esperado
+277,2348,50,2026-05-02,No era lo esperado
+278,2354,5,2026-04-29,Llegó dañado
+279,2363,47,14/04/2026,Llegó dañado
+280,2368,9,25 de abril de 2026,Defecto de fábrica
+281,2370,16,4 de mayo de 2026,No era lo esperado
+282,2379,5,2026-05-04,Defecto de fábrica
+283,2399,11,2026-04-21,Llegó dañado
+284,2410,28,2026-04-26,No era lo esperado
+285,2411,36,2026-04-27,No era lo esperado
+286,2444,9,2026-05-08,Defecto de fábrica
+287,2449,10,2026-05-03,Llegó dañado
+288,2459,5,16/05/2026,Llegó dañado
+289,2468,42,2026-05-05,Llegó dañado
+290,2486,11,12/05/2026,Llegó dañado
+291,2488,9,2026-05-17,Defecto de fábrica
+292,2491,45,2026-04-23,No era lo esperado
+293,2497,9,2026-05-15,No era lo esperado
+294,2501,25,2026-05-03,No era lo esperado
+295,2502,11,2026-05-07,No era lo esperado
+296,2508,5,18/05/2026,Llegó dañado
+297,2511,9,17/05/2026,Llegó tarde
+298,2522,25,2026-04-24,Defecto de fábrica
+299,2542,36,2026-05-24,Llegó dañado
+300,2549,5,2026-05-02,No era lo esperado
+301,2562,16,5 de mayo de 2026,Defecto de fábrica
+302,2573,11,23/05/2026,Defecto de fábrica
+303,2573,36,16/05/2026,No era lo esperado
+304,2609,1,2026-05-21,No era lo esperado
+305,2614,20,2026-05-21,Defecto de fábrica
+306,2615,5,2026-05-21,No era lo esperado
+307,2623,55,22 de mayo de 2026,Llegó dañado
+308,2625,34,11 de mayo de 2026,No era lo esperado
+309,2629,37,2026-05-24,Defecto de fábrica
+310,2647,1,25-may-2026,Llegó tarde
+311,2662,25,25/05/2026,No era lo esperado
+312,2671,5,15/05/2026,Defecto de fábrica
+313,2674,25,2026-05-22,No era lo esperado
+314,2691,12,27/05/2026,No era lo esperado
+315,2697,9,20/05/2026,Llegó dañado
+316,2703,11,2026-05-20,No era lo esperado
+317,2727,25,2026-06-07,Llegó tarde
+318,2728,1,2026-05-12,Defecto de fábrica
+319,2729,11,05-jun-2026,Defecto de fábrica
+320,2754,25,19/05/2026,Talla incorrecta
+321,2756,7,2026-05-19,Llegó dañado
+322,2760,22,2026-06-05,Talla incorrecta
+323,2761,11,15/05/2026,Defecto de fábrica
+324,2773,58,2026-05-18,Llegó tarde
+325,2822,3,18-may-2026,No era lo esperado
+326,2832,52,2026-06-08,No era lo esperado
+327,2861,36,2026-05-24,Llegó tarde
+328,2867,10,2026-06-15,Defecto de fábrica
+329,2867,22,2026-06-02,No era lo esperado
+330,2882,9,2026-06-10,Defecto de fábrica
+331,2888,11,2026-06-09,Llegó dañado
+332,2890,36,2026-05-27,Defecto de fábrica
+333,2899,35,2026-06-13,Defecto de fábrica
+334,2900,5,18-jun-2026,Defecto de fábrica
+335,2908,5,26-may-2026,Llegó dañado
+336,2917,5,2026-06-16,No era lo esperado
+337,2918,1,08-jun-2026,Defecto de fábrica
+338,2926,25,31 de mayo de 2026,Defecto de fábrica
+339,2933,9,2026-06-15,Llegó dañado
+340,2952,9,2026-05-25,Llegó dañado
+341,2958,25,2026-05-26,No era lo esperado
+342,2961,11,18-jun-2026,Defecto de fábrica
+343,2962,5,2026-05-28,Defecto de fábrica
+344,2963,35,09/06/2026,Llegó dañado
+345,2963,40,17/06/2026,No era lo esperado
+346,2964,5,27/05/2026,Defecto de fábrica
+347,2970,5,2026-06-08,Defecto de fábrica
+348,2976,7,30/05/2026,No era lo esperado
+349,2988,50,29/05/2026,Defecto de fábrica
+350,2993,24,15/06/2026,Talla incorrecta
+351,2995,5,2026-06-21,Llegó tarde
+352,2999,1,20/06/2026,Llegó dañado
+353,3006,36,2026-06-17,Llegó dañado
+354,3021,36,2026-06-14,Llegó dañado
+355,3034,5,2026-06-14,Llegó dañado
+356,3039,5,2026-06-25,No era lo esperado
+357,3048,5,2026-06-27,No era lo esperado
+358,3058,5,06-jun-2026,Llegó dañado
+359,3059,11,2026-06-18,No era lo esperado
+360,3060,13,2026-06-16,Defecto de fábrica
+361,3103,53,23/06/2026,Defecto de fábrica
+362,3105,16,2026-06-18,No era lo esperado
+363,3123,14,14/06/2026,Defecto de fábrica
+364,3140,11,25/06/2026,No era lo esperado
+365,3167,4,2026-06-11,Llegó dañado
+366,3179,10,10-jun-2026,Llegó dañado
+367,3187,25,05/07/2026,No era lo esperado
+368,3193,25,2026-06-25,No era lo esperado
+369,3196,11,2026-06-15,No era lo esperado
+370,3206,57,3 de julio de 2026,No era lo esperado
+371,3214,58,14-jun-2026,Llegó dañado
+372,3221,36,2026-07-07,No era lo esperado
+373,3251,36,28-jun-2026,No era lo esperado
+374,3255,9,20/06/2026,Defecto de fábrica
+375,3269,37,2026-07-13,No era lo esperado
+376,3272,5,2026-07-04,No era lo esperado
+377,3276,34,06/07/2026,No era lo esperado
+378,3282,7,2026-07-14,Llegó dañado
+379,3285,25,2026-07-14,No era lo esperado
+380,3301,36,2026-07-10,Defecto de fábrica
+381,3332,11,2026-07-17,Defecto de fábrica
+382,3338,11,25 de junio de 2026,No era lo esperado
+383,3338,5,29/06/2026,Llegó dañado
+384,3338,17,2026-06-24,Defecto de fábrica
+385,3345,53,2026-06-24,Llegó dañado
+386,3359,36,2026-07-16,Defecto de fábrica
+387,3359,5,19/07/2026,No era lo esperado
+388,3361,16,2026-07-19,Llegó dañado
+389,3364,30,2026-07-15,Defecto de fábrica
+390,3365,20,06/07/2026,Defecto de fábrica
+391,3366,16,13/07/2026,No era lo esperado
+392,3371,36,07/07/2026,No era lo esperado
+393,3375,44,2026-07-18,No era lo esperado
+394,3380,40,2026-07-01,Llegó dañado
+395,3386,31,19/07/2026,No era lo esperado
+396,3392,36,2026-06-27,Defecto de fábrica
+397,3398,16,2026-06-27,Defecto de fábrica
+398,3399,7,2026-07-13,Defecto de fábrica
+399,3425,56,2026-07-20,Defecto de fábrica
+400,3426,31,2026-07-17,Defecto de fábrica
+401,3432,51,29-jun-2026,Llegó dañado
+402,3442,11,29-jun-2026,Llegó dañado
+403,3447,22,2026-07-23,No era lo esperado
+404,3453,5,2026-07-12,Defecto de fábrica
+405,3454,4,2026-07-11,Llegó tarde
+406,3456,50,2026-07-13,Llegó dañado
+407,3478,11,2026-07-11,Llegó dañado
+408,3498,36,2026-07-28,Defecto de fábrica
+409,3510,25,2026-07-04,Defecto de fábrica
+410,3529,5,2026-07-31,Llegó tarde
+411,3530,5,07/07/2026,No era lo esperado
+412,3537,15,30-jul-2026,Defecto de fábrica
+413,3542,12,2026-07-12,Llegó dañado
+414,3545,11,17 de julio de 2026,Llegó dañado
+415,3553,20,2026-07-12,Defecto de fábrica
+416,3566,5,2026-07-08,No era lo esperado
+417,3567,11,2026-07-07,Llegó dañado
+418,3570,5,24/07/2026,Llegó dañado
+419,3579,14,20-jul-2026,Defecto de fábrica
+420,3586,5,15-jul-2026,Defecto de fábrica
+421,3595,27,10/07/2026,No era lo esperado
+422,3596,5,11-jul-2026,Defecto de fábrica
+423,3598,36,2026-07-17,Llegó dañado
+424,3599,11,2026-08-04,No era lo esperado
+425,3601,11,14/07/2026,Llegó dañado
+426,3614,3,2026-08-06,Defecto de fábrica
+427,3623,2,2026-07-31,Llegó dañado
+428,3626,29,2026-07-19,Llegó tarde
+429,3642,32,2026-07-15,No era lo esperado
+430,3646,5,2026-07-27,Llegó tarde
+431,3651,4,2026-07-20,Llegó dañado
+432,3668,36,2026-07-21,Defecto de fábrica
+433,3684,9,13/08/2026,Defecto de fábrica
+434,3691,30,28-jul-2026,No era lo esperado
+435,3717,3,2026-08-10,Defecto de fábrica
+436,3729,37,2026-08-14,Llegó dañado
+437,3742,36,2026-08-09,No era lo esperado
+438,3744,18,14-ago-2026,Defecto de fábrica
+439,3766,5,2026-08-05,Llegó dañado
+440,3768,5,17/08/2026,No era lo esperado
+441,3791,36,2026-08-15,No era lo esperado
+442,3794,36,2026-08-17,Llegó dañado
+443,3808,5,2026-08-13,Llegó dañado
+444,3816,50,2026-08-07,Defecto de fábrica
+445,3818,11,2026-08-23,Llegó dañado
+446,3822,1,10-ago-2026,Llegó dañado
+447,3836,32,2026-08-03,No era lo esperado
+448,3858,5,13-ago-2026,Defecto de fábrica
+449,3869,21,2026-08-15,No era lo esperado
+450,3871,11,2026-08-08,No era lo esperado
+451,3877,7,2026-08-04,Llegó dañado
+452,3916,5,2026-08-29,Defecto de fábrica
+453,3924,25,2026-08-13,Talla incorrecta
+454,3927,25,2026-08-26,No era lo esperado
+455,3935,7,2026-09-03,Llegó tarde
+456,3935,3,2026-08-13,Defecto de fábrica
+457,3936,35,2026-08-14,No era lo esperado
+458,3936,20,28/08/2026,Llegó dañado
+459,3940,6,2026-08-15,No era lo esperado
+460,3954,11,21/08/2026,Defecto de fábrica
+461,3968,11,16/08/2026,No era lo esperado
+462,3970,58,24/08/2026,No era lo esperado
+463,3974,14,2026-08-26,No era lo esperado
+464,3986,40,21-ago-2026,No era lo esperado
+465,3988,36,07/09/2026,Defecto de fábrica
+466,3996,9,26/08/2026,Llegó dañado
+467,4028,5,2026-08-27,Defecto de fábrica
+468,4048,11,2026-08-19,Llegó dañado
+469,4079,11,2026-08-28,Llegó dañado
+470,4084,8,2026-09-08,Defecto de fábrica
+471,4102,25,2026-08-30,No era lo esperado
+472,4104,1,2026-08-29,Llegó dañado
+473,4109,30,2026-08-28,Talla incorrecta
+474,4111,22,28 de agosto de 2026,No era lo esperado
+475,4113,35,24-ago-2026,Defecto de fábrica
+476,4116,1,15/09/2026,Defecto de fábrica
+477,4131,22,2026-09-03,No era lo esperado
+478,4137,11,2026-09-09,Llegó dañado
+479,4139,25,27 de agosto de 2026,Defecto de fábrica
+480,4157,8,31-ago-2026,Defecto de fábrica
+481,4158,31,14-sep-2026,No era lo esperado
+482,4176,15,2026-09-23,Defecto de fábrica
+483,4188,36,2026-09-26,Defecto de fábrica
+484,4201,52,14 de septiembre de 2026,Llegó dañado
+485,4202,55,05/09/2026,No era lo esperado
+486,4203,11,11-sep-2026,Defecto de fábrica
+487,4221,25,26/09/2026,Talla incorrecta
+488,4221,40,2026-09-12,Talla incorrecta
+489,4225,9,28 de septiembre de 2026,Defecto de fábrica
+490,4237,11,2026-09-14,Defecto de fábrica
+491,4238,45,2026-09-23,Llegó dañado
+492,4243,11,11 de septiembre de 2026,Llegó tarde
+493,4265,5,17/09/2026,Defecto de fábrica
+494,4294,25,2026-09-25,Talla incorrecta
+495,4294,9,15/09/2026,Llegó tarde
+496,4297,12,30-sep-2026,Defecto de fábrica
+497,4304,39,04/10/2026,No era lo esperado
+498,4311,5,23/09/2026,Defecto de fábrica
+499,4330,11,2026-09-13,No era lo esperado
+500,4341,57,2026-09-27,Llegó tarde
+501,4343,5,2026-10-06,Defecto de fábrica
+502,4345,34,29/09/2026,Defecto de fábrica
+503,4347,22,16/09/2026,Talla incorrecta
+504,4367,5,28/09/2026,Llegó tarde
+505,4377,50,15/09/2026,Llegó dañado
+506,4409,32,05-oct-2026,Llegó tarde
+507,4412,5,3 de octubre de 2026,No era lo esperado
+508,4420,36,2026-10-03,Defecto de fábrica
+509,4421,20,2026-09-25,No era lo esperado
+510,4422,15,30-sep-2026,Defecto de fábrica
+511,4425,24,2026-09-30,Defecto de fábrica
+512,4431,5,13/10/2026,Defecto de fábrica
+513,4433,24,2026-09-23,Talla incorrecta
+514,4436,7,10 de octubre de 2026,Llegó dañado
+515,4441,25,2026-09-28,Defecto de fábrica
+516,4455,25,2026-09-22,No era lo esperado
+517,4460,11,07/10/2026,No era lo esperado
+518,4472,9,2026-09-30,Llegó tarde
+519,4492,21,2026-10-04,No era lo esperado
+520,4506,11,2026-10-03,No era lo esperado
+521,4511,32,12/10/2026,Llegó dañado
+522,4525,25,15/10/2026,Talla incorrecta
+523,4564,36,2026-10-05,Talla incorrecta
+524,4564,5,24/10/2026,Llegó dañado
+525,4571,11,2026-10-12,No era lo esperado
+526,4580,25,2026-10-08,No era lo esperado
+527,4590,45,29/10/2026,Llegó tarde
+528,4596,1,2026-10-14,Defecto de fábrica
+529,4606,11,28/10/2026,Llegó dañado
+530,4629,36,18/10/2026,No era lo esperado
+531,4637,10,2026-10-12,Defecto de fábrica
+532,4640,25,13-oct-2026,Talla incorrecta
+533,4643,45,15/10/2026,No era lo esperado
+534,4644,5,2026-10-30,Llegó dañado
+535,4648,5,2026-10-12,No era lo esperado
+536,4653,5,2026-10-20,No era lo esperado
+537,4653,36,2026-10-30,No era lo esperado
+538,4655,12,24 de octubre de 2026,Defecto de fábrica
+539,4655,7,13/10/2026,No era lo esperado
+540,4665,37,2026-10-23,No era lo esperado
+541,4665,9,25/10/2026,Defecto de fábrica
+542,4697,5,2026-10-20,Llegó dañado
+543,4710,36,21/10/2026,Llegó dañado
+544,4710,5,09/11/2026,No era lo esperado
+545,4714,50,06/11/2026,Llegó dañado
+546,4715,11,2026-11-04,Llegó dañado
+547,4732,7,2026-10-29,Llegó dañado
+548,4735,36,10/11/2026,No era lo esperado
+549,4746,5,2026-11-03,Llegó tarde
+550,4749,25,27-oct-2026,Llegó tarde
+551,4751,48,30-oct-2026,Defecto de fábrica
+552,4754,36,2026-11-10,Defecto de fábrica
+553,4756,10,30-oct-2026,Defecto de fábrica
+554,4760,5,28/10/2026,Defecto de fábrica
+555,4761,5,11/11/2026,Llegó dañado
+556,4767,5,2026-11-12,Llegó dañado
+557,4767,13,25-oct-2026,Defecto de fábrica
+558,4775,25,2026-10-29,Talla incorrecta
+559,4777,9,2026-10-28,Defecto de fábrica
+560,4783,5,2026-10-26,Llegó dañado
+561,4789,10,02-nov-2026,Llegó dañado
+562,4813,21,2026-10-20,Talla incorrecta
+563,4815,52,2026-11-12,Defecto de fábrica
+564,4846,1,2026-10-22,No era lo esperado
+565,4846,57,2026-11-07,No era lo esperado
+566,4851,50,07-nov-2026,Llegó dañado
+567,4854,14,2026-11-18,Llegó dañado
+568,4872,8,12/11/2026,Defecto de fábrica
+569,4895,36,2026-11-06,Defecto de fábrica
+570,4920,5,2026-10-31,No era lo esperado
+571,4949,11,08/11/2026,Llegó dañado
+572,4978,5,2026-11-06,Llegó dañado
+573,4989,10,2026-11-10,No era lo esperado

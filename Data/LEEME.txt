@@ -1,0 +1,39 @@
+DATASET FICTICIO - TIENDA EN LÍNEA (periodo: 1-nov-2025 a 31-oct-2026)
+========================================================================
+Todos los datos son sintéticos: nombres, clientes, pedidos y montos fueron
+generados al azar para práctica y portafolio. No provienen de ninguna empresa
+real ni de ningún cliente real. Moneda: pesos mexicanos (MXN).
+
+TABLAS (UTF-8 con BOM, separador coma)
+  clientes(id, nombre, ciudad, segmento, fecha_alta)            500 filas
+  productos(id, nombre, categoria, costo, precio)               60 filas
+  pedidos(id, cliente_id, fecha, canal, estado)                 5,000 filas
+  detalle_pedidos(id, pedido_id, producto_id, cantidad, descuento)  ~9,300 filas
+  devoluciones(id, pedido_id, producto_id, fecha, motivo)       ~570 filas
+  catalogos(tipo, valor)   <- valores válidos para dropdowns y para la limpieza
+
+NOTAS
+  - descuento es una fracción (0.15 = 15%) aplicada al precio de lista.
+  - Ingreso de una línea = cantidad * precio * (1 - descuento).
+  - Margen de una línea = ingreso - cantidad * costo.
+  - Solo cuentan para ventas los pedidos con estado Entregado.
+  - Las devoluciones corresponden a líneas de pedidos entregados.
+
+DATOS SUCIOS (a propósito, para limpiarlos con VBA)
+  1. pedidos.fecha y devoluciones.fecha mezclan formatos:
+       2026-03-14 | 14/03/2026 (dd/mm/aaaa) | 14-mar-2026 | 14 de marzo de 2026
+  2. productos.categoria tiene variantes: mayúsculas/minúsculas, sin acento,
+     espacios al inicio o al final.
+  3. pedidos.canal y pedidos.estado tienen variantes de mayúsculas y espacios.
+  4. detalle_pedidos.descuento viene vacío en ~2% de las filas.
+     Decisión sugerida: tratar vacío como 0 y documentarlo en tu proyecto.
+
+TIP AL ABRIR LOS ARCHIVOS EN EXCEL
+  Excel convierte algunas fechas solo al abrir el CSV, según la configuración
+  regional, y puede dejar formatos mezclados. Para que tu macro reciba el texto
+  original, impórtalos con Datos > Obtener datos > Desde texto/CSV y define las
+  columnas de fecha como Texto.
+
+CLAVE DE CORRECCIÓN (carpeta clave_de_correccion)
+  Contiene los valores correctos para que compruebes tu limpieza. No la abras
+  hasta terminar tu macro.

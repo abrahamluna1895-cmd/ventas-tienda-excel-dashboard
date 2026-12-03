@@ -1,0 +1,61 @@
+﻿id,nombre,categoria,costo,precio
+1,Audífonos Bluetooth Pulse,Electrónica,1205.05,1519.0
+2,Bocina Portátil Wave,Electrónica,603.8,779.0
+3,Cargador Rápido 30W,Electrónica,1365.18,1869.0
+4,Smartwatch Fit Pro,Electrónica,1622.1,2049.0
+5,Teclado Inalámbrico Slim,ELECTRÓNICA,846.17,1069.0
+6,Mouse Ergonómico Flow,Electrónica,510.75,689.0
+7,Cámara Web HD 1080,ELECTRÓNICA,193.78,249.0
+8,Power Bank 10000 mAh,Electrónica,1222.31,1639.0
+9,Lámpara LED Inteligente,Electrónica,513.73,699.0
+10,Tableta Gráfica Lite,Electrónica,1485.56,1859.0
+11,Juego de Sartenes Antiadherentes,hogar,740.77,1279.0
+12,Organizador de Closet, Hogar,359.01,569.0
+13,Set de Toallas de Algodón,Hogar,864.91,1409.0
+14,Cafetera de Goteo 12 Tazas,Hogar,156.05,249.0
+15,Licuadora Compacta,Hogar,774.95,1319.0
+16,Aspiradora Portátil, Hogar,741.85,1289.0
+17,Cobertor Matrimonial,Hogar,519.71,949.0
+18,Cojín Decorativo Lino, Hogar,390.4,659.0
+19,Difusor de Aromas,Hogar,760.11,1299.0
+20,Caja Organizadora Apilable,Hogar,786.6,1329.0
+21,Playera Básica Algodón,Ropa,510.93,1039.0
+22,Sudadera con Capucha,Ropa,205.85,439.0
+23,Pantalón Mezclilla Recto,Ropa,111.07,239.0
+24,Chamarra Ligera Impermeable,Ropa,124.64,269.0
+25,Vestido Casual Verano,Ropa,466.84,1009.0
+26,Tenis Urbanos Blancos,Ropa,296.92,619.0
+27,Calcetas Deportivas Paquete 3,Ropa,230.87,569.0
+28,Camisa Lino Manga Larga,Ropa,474.74,1089.0
+29,Short Casual,ropa,169.53,399.0
+30,Gorra Ajustable,Ropa,164.58,359.0
+31,Tapete de Yoga,Deportes,792.35,1249.0
+32,Mancuernas 5 kg Par,DEPORTES,476.57,759.0
+33,Botella Térmica 750 ml,deportes,685.28,1109.0
+34,Cuerda para Saltar,deportes,237.21,349.0
+35,Banda de Resistencia Set,Deportes,300.28,449.0
+36,Mochila Deportiva 25 L,DEPORTES,224.02,369.0
+37,Balón de Fútbol Núm 5, Deportes,709.75,1069.0
+38,Guantes de Gimnasio,DEPORTES,548.47,839.0
+39,Rodillo de Espuma,Deportes,737.62,1129.0
+40,Reloj Cronómetro Deportivo,Deportes,263.36,389.0
+41,Crema Hidratante Facial,Belleza,298.23,709.0
+42,Shampoo Reparador,BELLEZA,308.91,859.0
+43,Sérum Vitamina C,Belleza,223.72,529.0
+44,Protector Solar FPS 50,belleza,498.87,1259.0
+45,Mascarilla de Arcilla,Belleza,81.82,189.0
+46,Perfume Floral 50 ml,Belleza,90.44,239.0
+47,Set de Brochas Maquillaje,Belleza,404.36,999.0
+48,Aceite Capilar Argán,Belleza,69.22,169.0
+49,Jabón Facial Suave,Belleza ,498.22,1259.0
+50,Labial Mate Tono Cereza,Belleza,486.7,1339.0
+51,Bloques de Construcción 500 pzas, Juguetes,56.31,99.0
+52,Muñeca de Trapo,Juguetes,424.94,719.0
+53,Carro de Control Remoto,Juguetes,196.75,339.0
+54,Rompecabezas 1000 piezas,JUGUETES,111.35,189.0
+55,Juego de Mesa Familiar, Juguetes,299.55,549.0
+56,Peluche Oso Mediano,JUGUETES,531.72,859.0
+57,Set de Plastilina,JUGUETES,325.32,519.0
+58,Pista de Carreras,Juguetes,551.95,989.0
+59,Kit de Ciencia Infantil,juguetes,214.14,369.0
+60,Figura Articulada Robot,juguetes,384.93,609.0

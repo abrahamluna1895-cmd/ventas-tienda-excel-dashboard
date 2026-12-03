@@ -41,4 +41,4 @@ The objective of this project is to build an automated, end-to-end data cleansin
 
 ## Dashboard Preview
 
-![Executive E-Commerce Sales & Returns Dashboard](C:\Users\snoop\Documents\Portfolio\Proyectos (Trabajo Remoto))
+![Executive E-Commerce Sales & Returns Dashboard](Images/Dashboard.png)
